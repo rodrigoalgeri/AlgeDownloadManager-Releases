@@ -1,0 +1,8 @@
+ALGE DOWNLOAD MANAGER — LICENÇA PROPRIETÁRIA DE USO
+Copyright © 2026 Rodrigo Lampert Algeri / AlgeriTec. Todos os direitos reservados.
+
+O software é licenciado, não vendido. A instalação e o uso da cópia obtida pelo canal oficial são permitidos para uso próprio, sujeito a estes termos. Nenhum direito sobre o código-fonte, marcas ou identidade visual é transferido ao usuário.
+
+Salvo autorização prévia e expressa do titular ou direito inderrogável previsto em lei, é proibido copiar para redistribuição, espelhar, republicar, sublicenciar, vender, revender, comercializar, realizar forks, modificar para criar ou distribuir obras derivadas, ou distribuir o software, seus instaladores, atualizações, código e elementos de identidade visual. Não é concedida licença de código aberto. É permitida a indicação do link oficial de download e a cópia de segurança pessoal nos limites legais.
+
+O software é fornecido no estado em que se encontra, sujeito aos direitos obrigatórios do consumidor e demais normas aplicáveis. O usuário deve respeitar os direitos de terceiros sobre os arquivos baixados. Componentes de terceiros permanecem sujeitos às suas respectivas licenças; estes termos não restringem os direitos nelas concedidos.
