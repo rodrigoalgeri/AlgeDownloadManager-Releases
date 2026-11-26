@@ -1,4 +1,5 @@
 <div align="center">
+<img src="assets/logo.png" width="96" alt="Logo oficial ADM">
 
 # Alge Download Manager
 
@@ -9,6 +10,22 @@
 [Visão geral](#visão-geral) · [Download](#download) · [Atualizações](#atualizações) · [Licença](#licença)
 
 </div>
+
+## Conheça a interface
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/design-dark.jpg">
+<img src="assets/design-light.jpg" alt="Conceito visual aprovado">
+</picture>
+
+<sub>Conceito visual aprovado; dados ilustrativos.</sub>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/interface-dark.jpg">
+<img src="assets/interface-light.jpg" alt="Interface implementada com dados de demonstração">
+</picture>
+
+<sub>Renderização do código 0.4.0 em ambiente de teste. Ainda não representa uma compilação Windows homologada.</sub>
 
 ## Visão geral
 
