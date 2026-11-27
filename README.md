@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/logo.png" width="96" alt="Logo oficial ADM">
+<img src="assets/logo.svg" width="96" alt="Logo oficial ADM">
 
 # Alge Download Manager
 
@@ -10,6 +10,12 @@
 [Visão geral](#visão-geral) · [Download](#download) · [Atualizações](#atualizações) · [Licença](#licença)
 
 </div>
+
+## Identidade visual
+
+<img src="assets/logo.svg" width="64" alt="Ícone oficial do ADM"> <img src="assets/setup-logo.svg" width="64" alt="Ícone exclusivo do instalador ADM">
+
+Ícones oficiais: aplicativo e instalador. As imagens abaixo registram etapas anteriores do projeto.
 
 ## Conheça a interface
 
@@ -35,10 +41,10 @@ A primeira edição, 0.4.0, está em preparação para homologação. O projeto 
 
 ## Download
 
-**Windows 10/11 x64 · Instalador MSI**
+**Windows 10/11 x64 · ADM Setup (EXE com MSI incorporado)**
 
 > [!NOTE]
-> Ainda não há instalador oficial publicado. A primeira compilação está sendo preparada. 
+> Ainda não há instalador oficial publicado neste repositório. As builds privadas Alpha estão em homologação. 
 
 [Consultar versões oficiais](https://github.com/rodrigoalgeri/AlgeDownloadManager-Releases/releases)
 
